@@ -1,0 +1,11 @@
+@theme {
+  /* Configure Tailwind v4 engine */
+}
+
+@import "tailwindcss";
+
+/* Base application styling */
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
