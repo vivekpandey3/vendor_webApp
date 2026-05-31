@@ -28,4 +28,4 @@ UserSchema.methods.comparePassword = async function (candidatePassword) {
 const User =
   mongoose.models.User || mongoose.model("User", UserSchema);
 
-export default User;git add models/user.js
+export default User;
